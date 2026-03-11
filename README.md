@@ -10,27 +10,6 @@ A production-ready React application integrating WalletConnect using Wagmi v2 an
 - Web3Modal
 - Tailwind CSS
 
-## Project Structure
-```text
-project-root/
-├── client/
-│   ├── index.html
-│   └── src/
-│       ├── components/
-│       │   ├── ConnectWallet.tsx
-│       │   ├── ChainSwitcher.tsx
-│       │   └── WalletInfo.tsx
-│       ├── config/
-│       │   └── wagmiConfig.ts
-│       ├── pages/
-│       │   └── Home.tsx
-│       ├── App.tsx
-│       ├── main.tsx
-│       └── index.css
-├── package.json
-└── README.md
-```
-
 ## Step-by-Step Implementation
 
 1. **Setting up Wagmi configuration (`client/src/config/wagmiConfig.ts`)**
@@ -57,11 +36,3 @@ project-root/
 4. **Test Wallet Switching:** Click the connect button, select your desired wallet (MetaMask, Trust Wallet, or WalletConnect).
 5. **Test Chain Switching:** Click the network button to seamlessly switch between Ethereum Mainnet, Polygon, and Binance Smart Chain.
 
-## Demo Instructions for Loom Video
-
-To demonstrate the application:
-1. Start recording and explain the simple UI dashboard with buttons to manage the wallet.
-2. **Wallet Connection:** Click "Connect Wallet". A Web3Modal popup will appear displaying various wallets. Pick a wallet (e.g. MetaMask) and sign in.
-3. **Switching Wallets / Addresses:** Within the connected wallet app (like MetaMask), select a different account. You will immediately see the UI update to display the newly active address and balance.
-4. **Switching Chains:** Click the network switcher button on the dashboard. Choose a different network (e.g., switch from Ethereum Mainnet to Polygon). The active network tag and balance details will update immediately.
-5. Emphasize that all event handling (disconnect, connect, chain change) is seamlessly maintained by Wagmi and Web3Modal states underneath.
