@@ -34,5 +34,5 @@ A production-ready React application integrating WalletConnect using Wagmi v2 an
 2. Start the dev server: `npm run dev`
 3. The project will run on the URL shown in your console.
 4. **Test Wallet Switching:** Click the connect button, select your desired wallet (MetaMask, Trust Wallet, or WalletConnect).
-5. **Test Chain Switching:** Click the network button to seamlessly switch between Ethereum Mainnet, Polygon, and Binance Smart Chain.
+5. **Test Chain Switching:** Click the network button to seamlessly switch between Ethereum Mainnet, Polygon, and Binance Smart Chain
 
