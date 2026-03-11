@@ -1,0 +1,130 @@
+You are a senior Blockchain and React developer.
+
+I need you to build a **complete React project from scratch** that demonstrates **WalletConnect integration** for a blockchain application. The project must be production-ready and organized with a clean folder structure.
+
+### Project Requirements
+
+Build a React application that integrates **WalletConnect** and supports the following features:
+
+1. **Connect Wallet using WalletConnect**
+2. **Switch Blockchain Networks (Chains)**
+   Example chains:
+
+   * Ethereum Mainnet
+   * Polygon
+   * Binance Smart Chain
+3. **Switch Wallets**
+   Example wallets:
+
+   * MetaMask
+   * Trust Wallet
+   * WalletConnect-supported wallets
+4. **Switch Addresses/Accounts**
+   Detect and update when the user changes accounts in the wallet.
+
+### Tech Stack
+
+Use the following stack:
+
+* React (with Vite)
+* WalletConnect v2
+* Ethers.js or Viem
+* Wagmi
+* Web3Modal
+* JavaScript (or TypeScript if better)
+* Basic CSS or Tailwind for UI
+
+### Expected Output
+
+You must generate the **complete project from A to Z**, including:
+
+1. **Project Initialization**
+
+   * Command to create the project using Vite
+   * Install all required dependencies
+
+2. **Full Folder Structure**
+   Example format:
+
+project-root/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── ConnectWallet.jsx
+│   │   ├── ChainSwitcher.jsx
+│   │   ├── WalletInfo.jsx
+│   │
+│   ├── config/
+│   │   └── wagmiConfig.js
+│   │
+│   ├── hooks/
+│   │   └── useWallet.js
+│   │
+│   ├── pages/
+│   │   └── Home.jsx
+│   │
+│   ├── utils/
+│   │   └── chains.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+└── README.md
+
+3. **Step-by-Step Implementation**
+   Explain clearly:
+
+* Setting up Wagmi configuration
+* Setting up WalletConnect
+* Configuring chains
+* Connecting wallet
+* Switching chains
+* Detecting account changes
+* Handling wallet switching
+
+4. **UI Requirements**
+   Create simple UI with buttons:
+
+* Connect Wallet
+* Disconnect Wallet
+* Switch Chain
+* Display Connected Address
+* Display Current Network
+
+5. **Event Handling**
+   Handle these events:
+
+* wallet connect
+* wallet disconnect
+* account change
+* network change
+
+6. **Testing Instructions**
+   Explain how to run the project locally:
+
+* install dependencies
+* start dev server
+* test wallet switching
+* test chain switching
+
+7. **Demo Instructions for Loom Video**
+   Explain how to demonstrate:
+
+* wallet connection
+* switching chains
+* switching wallets
+* switching addresses
+
+### Important Rules
+
+* Write clean and beginner-friendly code
+* Explain every major step
+* Show full code for every file
+* Follow best practices for React and Web3
+* Ensure the project runs without errors
+
+Now generate the **complete project step by step with full code and explanations.**
